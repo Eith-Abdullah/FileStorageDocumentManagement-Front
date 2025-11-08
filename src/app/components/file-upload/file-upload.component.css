@@ -1,0 +1,95 @@
+.upload-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  color: #4f46e5;
+  margin-bottom: 20px;
+}
+
+.drop-zone {
+  border: 2px dashed #a5b4fc;
+  border-radius: 12px;
+  padding: 25px;
+  background-color: #f8fafc;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.drop-zone:hover {
+  background-color: #eef2ff;
+}
+
+.selected-file {
+  color: #4f46e5;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.upload-btn {
+  margin-top: 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.upload-btn:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+.upload-btn:disabled {
+  background: #c7d2fe;
+  cursor: not-allowed;
+}
+
+/* ✅ Progress bar */
+.progress-wrapper {
+  margin-top: 20px;
+}
+
+.progress-track {
+  width: 100%;
+  background-color: #e0e7ff;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #4f46e5;
+  height: 10px;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ✅ Messages */
+.message {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.message.success {
+  color: #16a34a;
+}
+
+.message.error {
+  color: #dc2626;
+}

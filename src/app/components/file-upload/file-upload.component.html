@@ -1,0 +1,40 @@
+<div class="upload-container">
+  <h2>📁 Upload Your File</h2>
+
+  <div
+    class="drop-zone"
+    (click)="fileInput.click()"
+  >
+    <p class="text-gray-500 mb-2">Drag & Drop your file here or click to browse</p>
+    <input type="file" #fileInput (change)="onFileSelected($event)" hidden />
+    <p *ngIf="selectedFile" class="selected-file">
+      Selected: {{ selectedFile?.name }}
+    </p>
+  </div>
+
+  <button
+    class="upload-btn"
+    (click)="onUpload()"
+    [disabled]="!selectedFile || isUploading"
+  >
+    {{ isUploading ? 'Uploading...' : 'Upload File' }}
+  </button>
+
+  <!-- Progress -->
+  <div class="progress-wrapper" *ngIf="isUploading">
+    <div class="progress-track">
+      <div class="progress-bar" [style.width.%]="progress"></div>
+    </div>
+    <p class="progress-text">{{ progress }}%</p>
+  </div>
+
+
+  <p
+    class="message"
+    *ngIf="message"
+    [class.success]="message.includes('successfully')"
+    [class.error]="message.includes('failed')"
+  >
+    {{ message }}
+  </p>
+</div>

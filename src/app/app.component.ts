@@ -1,3 +1,16 @@
+// import { Component } from '@angular/core';
+// import { FileUploadComponent } from './components/file-upload/file-upload.component';
+
+// @Component({
+//   selector: 'app-root',
+//   standalone: true,
+//   imports: [FileUploadComponent],
+//   template: `<h1>File Management System</h1>
+//              <app-file-upload></app-file-upload>`
+// })
+// export class AppComponent {}
+
+
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
@@ -5,9 +18,7 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-root',
   standalone: true,
   imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  template: `<router-outlet></router-outlet>`
 })
-export class AppComponent {
-  title = 'DocManagement-Front';
-}
+export class AppComponent {}
+
